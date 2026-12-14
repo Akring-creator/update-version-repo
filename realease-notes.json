@@ -1,7 +1,7 @@
 {
   "version": "6.17",
   "version_id" :"5b6a0c4e-35e2-44cf-812e-ba2ed68b05d5",
-  "min_required_version" : 44,
+  "min_required_version" : 62,
   "url": "https://github.com/Akring-creator/update-version-repo/releases/latest/download/Penilaian_Tanah.exe",
   "changelog": "Pembaruan dan Penyesuaian Fitur"
 }
